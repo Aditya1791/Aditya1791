@@ -1,9 +1,5 @@
 <div align="center">
 
-  <p align="center">
-    <img width="100%" src="./assets/aditya_profile_banner.png" alt="Aditya Ranjan Swain - 16:9 Profile Banner">
-  </p>
-
 <img src="readme-banner.svg" alt="Aditya Ranjan Swain" width="100%">
   <br/>
 
